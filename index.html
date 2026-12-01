@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List Aku</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>To-Do List Aku</h1>
+        <p id="info-statistik">Tugas: 0 | Selesai: 0</p>
+      </header>
+
+      <div class="layout">
+        <form id="form-tugas" class="kotak">
+          <h2>Tambah Tugas</h2>
+          <input
+            type="text"
+            id="input-tugas"
+            placeholder="Nama tugas..."
+            required
+          />
+          <select id="input-kategori">
+            <option value="Pribadi">Pribadi</option>
+            <option value="Sekolah">Sekolah</option>
+            <option value="Kerja">Kerja</option>
+          </select>
+          <input type="date" id="input-tanggal" />
+          <button type="submit">+ Tambah</button>
+
+          <div class="pilih-cepat">
+            <button type="button" onclick="setTanggal(0)">Hari Ini</button>
+            <button type="button" onclick="setTanggal(1)">Besok</button>
+          </div>
+        </form>
+
+        <div class="kotak">
+          <h2>Daftar Tugas</h2>
+          <ul id="daftar-tugas"></ul>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
