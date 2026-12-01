@@ -60,7 +60,6 @@ function hapusTugas(index) {
   tampilkanTugas();
 }
 
-// Fungsi buat ngambil tanggal hari ini (0) atau besok (1)
 function ambilTanggal(tambahHari) {
   const tgl = new Date();
   tgl.setDate(tgl.getDate() + tambahHari);
@@ -70,7 +69,6 @@ function ambilTanggal(tambahHari) {
   return `${tahun}-${bulan}-${hari}`;
 }
 
-// Fungsi saat tombol Hari Ini / Besok diklik
 function setTanggal(tambahHari) {
   document.getElementById('input-tanggal').value = ambilTanggal(tambahHari);
 }
